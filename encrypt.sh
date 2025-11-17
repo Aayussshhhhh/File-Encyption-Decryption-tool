@@ -1,4 +1,3 @@
-// encrypt
 #!/bin/bash
 
 # Usage: ./encrypt.sh <inputfile> <password>
